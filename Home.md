@@ -18,6 +18,8 @@ Welcome to the Google-Maps-for-iOS-Swift wiki!
 
 ![Displaying Google Maps.](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/1.png)
 
+![Current Location (Simulated)](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/2-0.png)
+
 ![Selecting Map Types.](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/2.png)
 
 ![Hybrid Google Map](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/3.png)
@@ -31,6 +33,10 @@ Welcome to the Google-Maps-for-iOS-Swift wiki!
 ![Create Route](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/6-0.png)
 
 ![Drawing Route on a Map](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/6-1.png)
+
+![Adding Waypoints to a route.](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/7.png)
+
+![Travel Modes.](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/8.png)
 
 ![Chandrra Launch](https://github.com/mchandrra/Google-Maps-for-iOS-Swift/blob/master/ScreenShots/%230.png)
 
