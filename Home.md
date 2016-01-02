@@ -8,6 +8,7 @@ Welcome to the Google-Maps-for-iOS-Swift wiki!
 ###     Spotting a custom Location.
 ###     Adding a Marker.
 ###     Drawing a route.
+###     Travel Modes.
 ###     Adding intermediate locations/waypoints to a route. Etc.
 
 
